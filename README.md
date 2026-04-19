@@ -33,7 +33,7 @@ Application for managing todos
 
 <img width="1407" height="906" alt="image" src="https://github.com/user-attachments/assets/bc42401e-da30-4057-84c0-35630de36ed0" />
 
-И двете колони разполагат с заглавие
+И двете колони разполагат със заглавие
 <img width="633" height="65" alt="image" src="https://github.com/user-attachments/assets/d53ed1b7-b0b2-4ad1-a046-70a2a16dc5bc" />
 <img width="628" height="67" alt="image" src="https://github.com/user-attachments/assets/5be90ed4-bc7e-427d-975b-bedfbe92397e" />
 
