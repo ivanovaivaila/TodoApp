@@ -1,0 +1,20 @@
+
+.todo-page {
+    padding: 20px;
+    background: #f6f7fb;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+
+    background: linear-gradient(90deg, #7f7fd5, #86a8e7, #91eae4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: fadeInDown 0.6s ease;
+}

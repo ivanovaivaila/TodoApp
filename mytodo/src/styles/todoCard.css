@@ -1,0 +1,150 @@
+.todo-card {
+    background: white;
+    border-radius: 16px;
+    padding: 16px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eee;
+
+    transition: all 0.25s ease;
+    animation: fadeInUp 0.5s ease;
+}
+
+
+.todo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+.todo-card.completed {
+    background: linear-gradient(135deg, #fdfdfd, #f3f4f6);
+}
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    background: linear-gradient(135deg, rgb(207, 183, 230), rgb(190, 160, 220));
+    color: white;
+
+    width: 320px;
+    min-height: 80px;
+    margin: 12px;
+    padding: 14px 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 18px;
+    box-shadow: 0 6px 15px rgba(120, 90, 180, 0.18);
+
+    transition: 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(120, 90, 180, 0.25);
+}
+
+
+.card-left {
+    display: flex;
+    flex-direction: column;    
+    align-items: flex-start;   
+    justify-content: center;
+    gap: 4px;
+
+    flex: 1;
+    text-align: left;
+}
+
+
+.card-id {
+    font-weight: 500;
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+
+.card-text {
+    font-size: 16px;
+}
+
+
+.card-btn {
+    border: none;
+    padding: 7px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 12px;
+
+    background: white;
+    color: rgb(190, 160, 220);
+
+    transition: 0.2s ease;
+}
+
+.card-btn:hover {
+    transform: scale(1.05);
+    background: #f3f4f6;
+}
+
+
+.card.done {
+    background: white;
+    color: #3b3b3b;
+
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.card.done .card-text {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.card.done .card-id {
+    color: #9ca3af;
+}
+
+.card.done .card-btn {
+    background: linear-gradient(135deg, rgb(207, 183, 230), rgb(190, 160, 220));
+    color: white;
+}
+
+.card.done .card-btn:hover {
+    opacity: 0.9;
+}
+
+.card-user {
+    font-size: 11px;
+    opacity: 0.75;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.card.done .card-user {
+    color: #9ca3af;
+}

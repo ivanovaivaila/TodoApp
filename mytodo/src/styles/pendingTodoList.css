@@ -1,0 +1,10 @@
+.filter-row {
+    display: flex;
+    gap: 12px;
+    align-items: flex-end;
+    margin-bottom: 12px;
+}
+
+.filter-row .left-filter {
+    width: 160px;
+}

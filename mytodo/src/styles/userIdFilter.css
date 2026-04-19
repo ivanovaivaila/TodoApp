@@ -1,0 +1,36 @@
+.left-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px;
+    width: 160px;
+}
+
+.filter-title {
+    font-size: 12px;
+    font-weight: 500;
+    color: #555;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.filter-dropdown {
+    padding: 6px 8px;
+    font-size: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #f8f8f8;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.filter-dropdown:hover {
+    border-color: #999;
+    background-color: #fff;
+}
+
+.filter-dropdown:focus {
+    outline: none;
+    border-color: #4a90e2;
+    background-color: #fff;
+}

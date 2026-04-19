@@ -1,0 +1,23 @@
+.todo-title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.todo-count {
+    background: linear-gradient(135deg, rgb(207, 183, 230), rgb(190, 160, 220));;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+
+    padding: 4px 10px;
+    border-radius: 999px;
+
+    min-width: 24px;
+    text-align: center;
+}
+
+.todo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
