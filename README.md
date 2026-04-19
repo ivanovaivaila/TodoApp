@@ -56,7 +56,7 @@ Application for managing todos
 Всяка една "карта" представляваща completed todo разполага и с Undo бутон, който служи за преместване на завършеното todo от Completed колоната обратно в Pending колоната
 <img width="453" height="151" alt="image" src="https://github.com/user-attachments/assets/2b1d8c57-7dec-4601-b296-6f29dbcd649f" />
 
-Лявата колона (Pending) разполага с един филтър и единцвид сортиране
+Лявата колона (Pending) разполага с един филтър и един вид сортиране
 <img width="463" height="83" alt="image" src="https://github.com/user-attachments/assets/01f6185c-2c4e-42c1-a0a8-d3b8194ea919" />
 
 Filter by user
